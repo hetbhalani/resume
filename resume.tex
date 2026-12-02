@@ -27,13 +27,14 @@
     \href{https://github.com/hetbhalani}{github.com/hetbhalani} 
 \end{center}
 
-\vspace{-4pt}
+\vspace{-3pt}
 
 %------------------------------------------------------------
 % Summary
 %------------------------------------------------------------
 \section*{Summary}
-AI Engineer specializing in \textbf{Generative AI, LLMs, and Agentic Workflows}, with a strong foundation in \textbf{machine learning, deep learning, LLMs and FineTuning}. Experienced in building \textbf{agentic workflows, REST APIs, and LLM-powered systems} using LangChain, LangGraph, and FastAPI, with hands-on expertise in \textbf{fine-tuning open-source models (QLoRA) and end-to-end cloud-native deployment}.
+AI Engineer specializing in \textbf{Generative AI, LLMs, and Agentic Workflows}, with a strong foundation in \textbf{machine learning, deep learning, LLMs and fine-tuning}. Experienced in building \textbf{agentic workflows, MCP, advanced RAG, REST APIs, and AI-powered systems} using LangChain, LangGraph, and FastAPI, with hands-on expertise in \textbf{fine-tuning open-source models (QLoRA) and end-to-end cloud-native deployment}.
+\vspace{3pt}
 
 %------------------------------------------------------------
 % Technical Skills
@@ -42,9 +43,10 @@ AI Engineer specializing in \textbf{Generative AI, LLMs, and Agentic Workflows},
 \begin{itemize}
     \item \textbf{Programming Languages:} Python, JavaScript, Java, SQL, C
     \item \textbf{AI / ML / DL:} PyTorch, TensorFlow, Scikit-learn, Hugging Face Transformers, LLM Fine-tuning (QLoRA, GGUF), Model Quantization, Transfer Learning
-    \item \textbf{Generative AI / LLM:} LangChain, LangGraph, LLM API, RAG, Prompt Engineering, Agentic Workflows, FAISS, Pinecone, LangSmith, LangFuse
-    \item \textbf{MLOps / Cloud / Web:} Docker, CI/CD, Apache Airflow, AWS (EC2, S3, IAM), Redis, FastAPI, Next.js, REST API, Git, Linux
+    \item \textbf{Generative AI / LLM:} LangChain, LangGraph, MCP , Hybrid RAG, Context Engineering, Prompt Engineering, Agentic Workflows, FAISS, Pinecone, LangSmith, LangFuse
+    \item \textbf{MLOps / Cloud / Web:} Docker, GitHub Actions (CI/CD), Apache Airflow, AWS (EC2, S3, IAM), PostgreSQL (pgvector), Redis, FastAPI, Pytest, Next.js, REST API, Git, Linux
 \end{itemize}
+\vspace{3pt}
 
 %------------------------------------------------------------
 % Projects
@@ -54,35 +56,41 @@ AI Engineer specializing in \textbf{Generative AI, LLMs, and Agentic Workflows},
 \textbf{HetGPT - Full-Stack AI Assistant} | \href{https://github.com/hetbhalani/HetGPT}{Link} \hfill \textit{Dec 2025 - Feb 2026} \\
 \textit{Python, FastAPI, LangChain, QLoRA, GGUF, FAISS, Pinecone, Docker, Next.js}
 \begin{itemize}[leftmargin=2em]
-    \item Developed a generative AI assistant with a \textbf{dual memory architecture} (short-term context + long-term summarization), \textbf{document RAG} (FAISS/Pinecone vector search), and \textbf{tool-use integrations} for real-time web search and weather.
+    \item Developed a generative AI assistant with a \textbf{dual memory architecture} (short-term + long-term  context), \textbf{document RAG} (FAISS/Pinecone vector search), and \textbf{tool-use integrations} for web search and weather.
     \item Fine-tuned \textbf{Qwen3-8B via QLoRA}, quantized to \textbf{Q4\_K\_M GGUF}, and deployed as a \textbf{REST API on Hugging Face Spaces}, achieving \textbf{fast inference speeds} via a llama.cpp Docker backend; secured with \textbf{JWT authentication} and device-level rate limiting.
 \end{itemize}
+\vspace{5pt}
+
+\textbf{PRikshak - Autonomous GitHub Issue Triage \& PR Review Bot} | \href{https://github.com/hetbhalani/PRikshak}{Link} \hfill \textit{Nov 2026 - Present} \\
+\textit{Python, FastAPI, LangGraph, MCP, PostgreSQL (pgvector), Tree-sitter, Redis (arq), Pydantic, LangFuse, Docker, AWS}
+\begin{itemize}[leftmargin=2em]
+    \item Built an event-driven GitHub App (\textbf{FastAPI}, \textbf{HMAC-SHA256}, \textbf{Redis}, \textbf{arq}) deployed with \textbf{Docker + Caddy HTTPS} on \textbf{AWS EC2} via \textbf{GitHub Actions CI/CD}.
+    \item Engineered \textbf{Tree-sitter AST chunking} and \textbf{Hybrid Search (BM25 + pgvector RRF)} exposed via 2 custom \textbf{read-only MCP servers} (\texttt{repo-mcp}, \texttt{issues-mcp}).
+    \item Implemented \textbf{LangGraph Triage \& 2-Pass Review + Critique} agents with \textbf{XML isolation}, \textbf{Pydantic guardrails}, secret redaction, \textbf{LangFuse tracing}, and a \textbf{40-case eval + 9-test CI gate}.
+\end{itemize}
+\vspace{5pt}
 
 \textbf{BuzzBot - Production-Grade AI Content Pipeline} | \href{https://github.com/hetbhalani/BuzzBot}{Link} \hfill \textit{Apr 2026 - May 2026} \\
-\textit{Python, LangGraph, Apache Airflow, Docker, AWS (EC2, S3, IAM), Tavily, Groq, Redis, LangSmith, LangFuse}
+\textit{Python, LangGraph, Apache Airflow, Docker, AWS, Tavily, Groq, Redis, LangSmith, LangFuse}
 \begin{itemize}[leftmargin=2em]
     \item Built an autonomous agentic pipeline using \textbf{LangGraph} and \textbf{Apache Airflow} that fetches, deduplicates, and reranks \textbf{10+ daily news articles}, persisting structured data securely into \textbf{AWS S3} using scoped IAM roles.
     \item Designed a \textbf{non-blocking Human-in-the-Loop (HITL)} workflow with a \textbf{Telegram Bot} and \textbf{Redis checkpointing}, suspending processes via \texttt{interrupt()} for manual review before auto-publishing to LinkedIn, saving \textbf{hours of time} of manual curation.
     \item Deployed the multi-container architecture on \textbf{AWS EC2} via \textbf{Docker} and \textbf{GitHub Actions CI/CD}, integrating \textbf{MLflow/LangFuse} to systematically version prompts and track generation quality metrics.
 \end{itemize}
-
-\textbf{Lexi - AI Writing Assistant (Chrome Extension)} | \href{https://github.com/hetbhalani/Lexi}{Link} \hfill \textit{Feb 2026 - Mar 2026} \\
-\textit{Python, FastAPI, LangGraph, Groq API, Chrome Extension MV3, MyMemory API}
-\begin{itemize}[leftmargin=2em]
-    \item Developed a \textbf{Chrome Extension)} with a \textbf{LangGraph-orchestrated FastAPI backend} supporting grammar correction, summarization, tone control, and a session-based \textbf{iterative rewrite workflow} (up to 3 rewrites) serving dynamic web users.
-    \item Engineered \textbf{multilingual translation capabilities across 15+ languages} with automatic language detection and a \textbf{Promptify feature} to convert raw user intents into structured, high-yield LLM prompts.
-\end{itemize}
+\vspace{5pt}
 
 %------------------------------------------------------------
 % Experience
 %------------------------------------------------------------
 \section*{Experience}
 
-\textbf{Teaching Assistant - Data Structures and Algorithms} \hfill \textit{Dec 2024 - May 2025} \\
+\textbf{Teaching Assistant - DSA \& Machine Learning} \hfill \textit{Dec 2024 - Aug 2026} \\
 Darshan University, Rajkot, Gujarat
 \begin{itemize}[leftmargin=2em]
-    \item Mentored \textbf{100+ junior students} across \textbf{80+ lab sessions} in data structures and algorithms, guiding hands-on \textbf{DSA problem-solving and implementation} through code reviews and one-on-one teaching.
+    \item Mentored 100+ students across 80+ Data Structures and Algorithms lab sessions, supporting hands-on problem-solving, implementation, and debugging.
+    \item Taught Machine Learning to 150+ students across 20+ lab sessions, guiding practical implementations and helping students understand core ML concepts.
 \end{itemize}
+\vspace{3pt}
 
 %------------------------------------------------------------
 % Education
@@ -92,13 +100,5 @@ Darshan University, Rajkot, Gujarat
 \textbf{Bachelor of Technology (B.Tech) - Computer Science and Engineering} \hfill \textit{Expected May 2027} \\
 Darshan University, Rajkot, Gujarat \hfill \textbf{CGPA: 8.91 / 10.0}
 
-%------------------------------------------------------------
-% Achievements
-%------------------------------------------------------------
-\section*{Achievements}
-\begin{itemize}
-    \item \textbf{\href{https://github.com/hetbhalani/Neural_Network_from_Scratch}{Neural Network from Scratch}} gained \textbf{37 GitHub stars and 8 forks} organically, demonstrating a strong foundation in deep learning math and backpropagation.
-    \item Led a \textbf{team of 6} in a \textbf{24-hour hackathon} (Code Arena), successfully architecting and delivering an \textbf{ML-powered finance optimizer} with personalized recommendations under strict time constraints.
-\end{itemize}
 
 \end{document}
