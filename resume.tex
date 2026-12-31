@@ -43,7 +43,7 @@ AI Engineer specializing in \textbf{Generative AI, LLMs, and Agentic Workflows},
 \begin{itemize}
     \item \textbf{Programming Languages:} Python, JavaScript, Java, SQL, C
     \item \textbf{AI / ML / DL:} PyTorch, TensorFlow, Scikit-learn, Hugging Face Transformers, LLM Fine-tuning (QLoRA, GGUF), Model Quantization, Transfer Learning
-    \item \textbf{Generative AI / LLM:} LangChain, LangGraph, MCP , Hybrid RAG, Context Engineering, Prompt Engineering, Agentic Workflows, FAISS, Pinecone, LangSmith, LangFuse
+    \item \textbf{Generative AI / LLM:} LangChain, LangGraph, MCP, Hybrid RAG, Context Engineering, Prompt Engineering, Agentic Workflows, FAISS, Pinecone, LangSmith, LangFuse
     \item \textbf{MLOps / Cloud / Web:} Docker, GitHub Actions (CI/CD), Apache Airflow, AWS (EC2, S3, IAM), PostgreSQL (pgvector), Redis, FastAPI, Pytest, Next.js, REST API, Git, Linux
 \end{itemize}
 \vspace{3pt}
@@ -53,22 +53,24 @@ AI Engineer specializing in \textbf{Generative AI, LLMs, and Agentic Workflows},
 %------------------------------------------------------------
 \section*{Projects}
 
+\textbf{PRikshak - Autonomous GitHub App \& Codebase Intelligence} | \href{https://github.com/hetbhalani/PRikshak}{Link} \hfill \textit{Nov 2026 - Present} \\
+\textit{Python, FastAPI, LangGraph, MCP, PostgreSQL (pgvector), Tree-sitter, Redis (arq), LangFuse, Docker, AWS}
+\begin{itemize}[leftmargin=2em]
+    \item Built an event-driven GitHub App (\textbf{FastAPI}, \textbf{Redis/arq}, \textbf{HMAC-SHA256}) deployed on \textbf{AWS EC2} via \textbf{Docker, Caddy HTTPS, and GitHub Actions CI/CD}, moving Redis locally after hitting \textbf{932K idle polling reads}.
+    \item Engineered \textbf{Tree-sitter AST chunking} and \textbf{Hybrid Search (BM25 + pgvector RRF)} exposed via 2 \textbf{read-only MCP servers} (\texttt{repo-mcp}, \texttt{issues-mcp}) with path blocking, \textbf{XML escaping}, and secret redaction.
+    \item Implemented \textbf{LangGraph} agents for \textbf{Triage, 2-Pass PR Review, Repo Q\&A (\texttt{/chat}), and a Docker-sandboxed Fixer} (\texttt{--network none}, \texttt{pytest}, Draft PRs only) with a \textbf{Gemini $\to$ Groq router} and \textbf{27-test CI gate}.
+\end{itemize}
+\vspace{5pt}
+
 \textbf{HetGPT - Full-Stack AI Assistant} | \href{https://github.com/hetbhalani/HetGPT}{Link} \hfill \textit{Dec 2025 - Feb 2026} \\
 \textit{Python, FastAPI, LangChain, QLoRA, GGUF, FAISS, Pinecone, Docker, Next.js}
 \begin{itemize}[leftmargin=2em]
-    \item Developed a generative AI assistant with a \textbf{dual memory architecture} (short-term + long-term  context), \textbf{document RAG} (FAISS/Pinecone vector search), and \textbf{tool-use integrations} for web search and weather.
+    \item Developed a generative AI assistant with a \textbf{dual memory architecture} (short-term + long-term context), \textbf{document RAG} (FAISS/Pinecone vector search), and \textbf{tool-use integrations} for web search and weather.
     \item Fine-tuned \textbf{Qwen3-8B via QLoRA}, quantized to \textbf{Q4\_K\_M GGUF}, and deployed as a \textbf{REST API on Hugging Face Spaces}, achieving \textbf{fast inference speeds} via a llama.cpp Docker backend; secured with \textbf{JWT authentication} and device-level rate limiting.
 \end{itemize}
 \vspace{5pt}
 
-\textbf{PRikshak - Autonomous GitHub Issue Triage \& PR Review Bot} | \href{https://github.com/hetbhalani/PRikshak}{Link} \hfill \textit{Nov 2026 - Present} \\
-\textit{Python, FastAPI, LangGraph, MCP, PostgreSQL (pgvector), Tree-sitter, Redis (arq), Pydantic, LangFuse, Docker, AWS}
-\begin{itemize}[leftmargin=2em]
-    \item Built an event-driven GitHub App (\textbf{FastAPI}, \textbf{HMAC-SHA256}, \textbf{Redis}, \textbf{arq}) deployed with \textbf{Docker + Caddy HTTPS} on \textbf{AWS EC2} via \textbf{GitHub Actions CI/CD}.
-    \item Engineered \textbf{Tree-sitter AST chunking} and \textbf{Hybrid Search (BM25 + pgvector RRF)} exposed via 2 custom \textbf{read-only MCP servers} (\texttt{repo-mcp}, \texttt{issues-mcp}).
-    \item Implemented \textbf{LangGraph Triage \& 2-Pass Review + Critique} agents with \textbf{XML isolation}, \textbf{Pydantic guardrails}, secret redaction, \textbf{LangFuse tracing}, and a \textbf{40-case eval + 9-test CI gate}.
-\end{itemize}
-\vspace{5pt}
+
 
 \textbf{BuzzBot - Production-Grade AI Content Pipeline} | \href{https://github.com/hetbhalani/BuzzBot}{Link} \hfill \textit{Apr 2026 - May 2026} \\
 \textit{Python, LangGraph, Apache Airflow, Docker, AWS, Tavily, Groq, Redis, LangSmith, LangFuse}
@@ -98,7 +100,7 @@ Darshan University, Rajkot, Gujarat
 \section*{Education}
 
 \textbf{Bachelor of Technology (B.Tech) - Computer Science and Engineering} \hfill \textit{Expected May 2027} \\
-Darshan University, Rajkot, Gujarat \hfill \textbf{CGPA: 8.91 / 10.0}
+Darshan University, Rajkot, Gujarat \hfill \textbf{CGPA: 8.90 / 10.0}
 
 
 \end{document}
